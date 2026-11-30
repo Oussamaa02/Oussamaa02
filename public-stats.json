@@ -1,27 +1,27 @@
 {
-  "as_of": "2026-11-28",
-  "period_start": "2025-11-23",
-  "period_end": "2026-11-28",
-  "calendar_days": 371,
-  "total_contributions": 1827,
+  "as_of": "2026-11-30",
+  "period_start": "2025-11-30",
+  "period_end": "2026-11-30",
+  "calendar_days": 366,
+  "total_contributions": 1819,
   "contributed_today": false,
-  "active_days": 260,
-  "active_day_percent": 70.1,
+  "active_days": 254,
+  "active_day_percent": 69.4,
   "best_day_count": 62,
   "best_day_dates": [
     "2026-10-30"
   ],
-  "avg_per_active_day": 7.0,
-  "current_streak": 1,
-  "current_streak_end": "2026-11-27",
-  "current_streak_start": "2026-11-27",
+  "avg_per_active_day": 7.2,
+  "current_streak": 0,
+  "current_streak_end": null,
+  "current_streak_start": null,
   "longest_streak": 24,
   "longest_streak_start": "2026-03-27",
   "longest_streak_end": "2026-04-19",
   "streak_rule": "Current streak ends today when today has contributions, otherwise yesterday (today may be incomplete). Both streaks are clipped to the displayed calendar window.",
   "window_rule": "Same window as GitHub's profile calendar: the Sunday before one year ago through today (UTC).",
   "monthly_contributions": {
-    "2025-11": 13,
+    "2025-11": 5,
     "2025-12": 84,
     "2026-01": 145,
     "2026-02": 99,
@@ -36,13 +36,6 @@
     "2026-11": 385
   },
   "daily_contributions": {
-    "2025-11-23": 2,
-    "2025-11-24": 1,
-    "2025-11-25": 1,
-    "2025-11-26": 1,
-    "2025-11-27": 2,
-    "2025-11-28": 1,
-    "2025-11-29": 0,
     "2025-11-30": 5,
     "2025-12-01": 5,
     "2025-12-02": 0,
@@ -406,19 +399,21 @@
     "2026-11-25": 0,
     "2026-11-26": 0,
     "2026-11-27": 6,
-    "2026-11-28": 0
+    "2026-11-28": 0,
+    "2026-11-29": 0,
+    "2026-11-30": 0
   },
   "languages": {
     "scope": "all",
     "private_repos": 7,
     "weighting": "commits",
-    "since": "2025-11-23",
+    "since": "2025-11-30",
     "repos": 15,
     "commits": 734,
     "shares": [
       [
         "TypeScript",
-        89.4
+        89.3
       ],
       [
         "CSS",
@@ -430,7 +425,7 @@
       ],
       [
         "JavaScript",
-        1.8
+        1.9
       ],
       [
         "HTML",

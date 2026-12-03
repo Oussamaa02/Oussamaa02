@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "period_start": "2025-11-30",
-  "period_end": "2026-12-02",
-  "calendar_days": 368,
+  "period_end": "2026-12-03",
+  "calendar_days": 369,
   "total_contributions": 1829,
   "contributed_today": false,
   "active_days": 256,
-  "active_day_percent": 69.6,
+  "active_day_percent": 69.4,
   "best_day_count": 62,
   "best_day_dates": [
     "2026-10-30"
   ],
   "avg_per_active_day": 7.1,
-  "current_streak": 2,
-  "current_streak_end": "2026-12-01",
-  "current_streak_start": "2026-11-30",
+  "current_streak": 0,
+  "current_streak_end": null,
+  "current_streak_start": null,
   "longest_streak": 24,
   "longest_streak_start": "2026-03-27",
   "longest_streak_end": "2026-04-19",
@@ -404,7 +404,8 @@
     "2026-11-29": 0,
     "2026-11-30": 1,
     "2026-12-01": 9,
-    "2026-12-02": 0
+    "2026-12-02": 0,
+    "2026-12-03": 0
   },
   "languages": {
     "scope": "all",
@@ -428,7 +429,7 @@
       ],
       [
         "JavaScript",
-        1.9
+        1.8
       ],
       [
         "HTML",

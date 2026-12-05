@@ -3,7 +3,7 @@
   "period_start": "2025-11-30",
   "period_end": "2026-12-05",
   "calendar_days": 371,
-  "total_contributions": 1875,
+  "total_contributions": 1876,
   "contributed_today": true,
   "active_days": 258,
   "active_day_percent": 69.5,
@@ -34,7 +34,7 @@
     "2026-09": 212,
     "2026-10": 282,
     "2026-11": 395,
-    "2026-12": 46
+    "2026-12": 47
   },
   "daily_contributions": {
     "2025-11-30": 5,
@@ -407,7 +407,7 @@
     "2026-12-02": 0,
     "2026-12-03": 0,
     "2026-12-04": 29,
-    "2026-12-05": 7
+    "2026-12-05": 8
   },
   "languages": {
     "scope": "all",
@@ -431,7 +431,7 @@
       ],
       [
         "JavaScript",
-        1.7
+        1.8
       ],
       [
         "HTML",

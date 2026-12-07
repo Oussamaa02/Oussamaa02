@@ -1,28 +1,27 @@
 {
-  "as_of": "2026-12-05",
-  "period_start": "2025-11-30",
-  "period_end": "2026-12-05",
-  "calendar_days": 371,
-  "total_contributions": 1876,
+  "as_of": "2026-12-07",
+  "period_start": "2025-12-07",
+  "period_end": "2026-12-07",
+  "calendar_days": 366,
+  "total_contributions": 1858,
   "contributed_today": true,
-  "active_days": 258,
-  "active_day_percent": 69.5,
+  "active_days": 255,
+  "active_day_percent": 69.7,
   "best_day_count": 62,
   "best_day_dates": [
     "2026-10-30"
   ],
   "avg_per_active_day": 7.3,
-  "current_streak": 2,
-  "current_streak_end": "2026-12-05",
-  "current_streak_start": "2026-12-04",
+  "current_streak": 1,
+  "current_streak_end": "2026-12-07",
+  "current_streak_start": "2026-12-07",
   "longest_streak": 24,
   "longest_streak_start": "2026-03-27",
   "longest_streak_end": "2026-04-19",
   "streak_rule": "Current streak ends today when today has contributions, otherwise yesterday (today may be incomplete). Both streaks are clipped to the displayed calendar window.",
   "window_rule": "Same window as GitHub's profile calendar: the Sunday before one year ago through today (UTC).",
   "monthly_contributions": {
-    "2025-11": 5,
-    "2025-12": 84,
+    "2025-12": 70,
     "2026-01": 145,
     "2026-02": 99,
     "2026-03": 113,
@@ -34,16 +33,9 @@
     "2026-09": 212,
     "2026-10": 282,
     "2026-11": 395,
-    "2026-12": 47
+    "2026-12": 48
   },
   "daily_contributions": {
-    "2025-11-30": 5,
-    "2025-12-01": 5,
-    "2025-12-02": 0,
-    "2025-12-03": 5,
-    "2025-12-04": 4,
-    "2025-12-05": 0,
-    "2025-12-06": 0,
     "2025-12-07": 0,
     "2025-12-08": 3,
     "2025-12-09": 4,
@@ -407,43 +399,45 @@
     "2026-12-02": 0,
     "2026-12-03": 0,
     "2026-12-04": 29,
-    "2026-12-05": 8
+    "2026-12-05": 8,
+    "2026-12-06": 0,
+    "2026-12-07": 1
   },
   "languages": {
     "scope": "all",
     "private_repos": 7,
     "weighting": "commits",
-    "since": "2025-11-30",
-    "repos": 15,
-    "commits": 772,
+    "since": "2025-12-07",
+    "repos": 12,
+    "commits": 766,
     "shares": [
       [
         "TypeScript",
-        89.7
+        90.3
       ],
       [
         "CSS",
-        4.4
+        4.5
       ],
       [
         "Python",
-        2.4
+        2.3
       ],
       [
         "JavaScript",
-        1.8
+        1.7
       ],
       [
         "HTML",
         0.5
       ],
       [
-        "Java",
-        0.4
+        "MDX",
+        0.3
       ],
       [
         "Other",
-        0.8
+        0.4
       ]
     ]
   },

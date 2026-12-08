@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "period_start": "2025-12-07",
-  "period_end": "2026-12-07",
-  "calendar_days": 366,
-  "total_contributions": 1858,
-  "contributed_today": true,
-  "active_days": 255,
-  "active_day_percent": 69.7,
+  "period_end": "2026-12-08",
+  "calendar_days": 367,
+  "total_contributions": 1860,
+  "contributed_today": false,
+  "active_days": 256,
+  "active_day_percent": 69.8,
   "best_day_count": 62,
   "best_day_dates": [
     "2026-10-30"
   ],
   "avg_per_active_day": 7.3,
-  "current_streak": 1,
+  "current_streak": 4,
   "current_streak_end": "2026-12-07",
-  "current_streak_start": "2026-12-07",
+  "current_streak_start": "2026-12-04",
   "longest_streak": 24,
   "longest_streak_start": "2026-03-27",
   "longest_streak_end": "2026-04-19",
@@ -32,8 +32,8 @@
     "2026-08": 61,
     "2026-09": 212,
     "2026-10": 282,
-    "2026-11": 395,
-    "2026-12": 48
+    "2026-11": 390,
+    "2026-12": 55
   },
   "daily_contributions": {
     "2025-12-07": 0,
@@ -376,10 +376,10 @@
     "2026-11-09": 16,
     "2026-11-10": 0,
     "2026-11-11": 0,
-    "2026-11-12": 21,
+    "2026-11-12": 19,
     "2026-11-13": 12,
-    "2026-11-14": 41,
-    "2026-11-15": 11,
+    "2026-11-14": 39,
+    "2026-11-15": 10,
     "2026-11-16": 16,
     "2026-11-17": 29,
     "2026-11-18": 7,
@@ -400,8 +400,9 @@
     "2026-12-03": 0,
     "2026-12-04": 29,
     "2026-12-05": 8,
-    "2026-12-06": 0,
-    "2026-12-07": 1
+    "2026-12-06": 2,
+    "2026-12-07": 6,
+    "2026-12-08": 0
   },
   "languages": {
     "scope": "all",

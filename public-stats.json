@@ -1,19 +1,19 @@
 {
-  "as_of": "2026-12-12",
-  "period_start": "2025-12-07",
-  "period_end": "2026-12-12",
-  "calendar_days": 371,
-  "total_contributions": 1896,
+  "as_of": "2026-12-14",
+  "period_start": "2025-12-14",
+  "period_end": "2026-12-14",
+  "calendar_days": 366,
+  "total_contributions": 1882,
   "contributed_today": true,
-  "active_days": 261,
-  "active_day_percent": 70.4,
+  "active_days": 257,
+  "active_day_percent": 70.2,
   "best_day_count": 62,
   "best_day_dates": [
     "2026-10-30"
   ],
   "avg_per_active_day": 7.3,
-  "current_streak": 9,
-  "current_streak_end": "2026-12-12",
+  "current_streak": 11,
+  "current_streak_end": "2026-12-14",
   "current_streak_start": "2026-12-04",
   "longest_streak": 24,
   "longest_streak_start": "2026-03-27",
@@ -21,7 +21,7 @@
   "streak_rule": "Current streak ends today when today has contributions, otherwise yesterday (today may be incomplete). Both streaks are clipped to the displayed calendar window.",
   "window_rule": "Same window as GitHub's profile calendar: the Sunday before one year ago through today (UTC).",
   "monthly_contributions": {
-    "2025-12": 70,
+    "2025-12": 45,
     "2026-01": 145,
     "2026-02": 99,
     "2026-03": 113,
@@ -33,16 +33,9 @@
     "2026-09": 212,
     "2026-10": 282,
     "2026-11": 390,
-    "2026-12": 91
+    "2026-12": 102
   },
   "daily_contributions": {
-    "2025-12-07": 0,
-    "2025-12-08": 3,
-    "2025-12-09": 4,
-    "2025-12-10": 4,
-    "2025-12-11": 1,
-    "2025-12-12": 10,
-    "2025-12-13": 3,
     "2025-12-14": 5,
     "2025-12-15": 2,
     "2025-12-16": 1,
@@ -403,18 +396,20 @@
     "2026-12-06": 2,
     "2026-12-07": 20,
     "2026-12-08": 11,
-    "2026-12-09": 2,
+    "2026-12-09": 4,
     "2026-12-10": 1,
     "2026-12-11": 2,
-    "2026-12-12": 6
+    "2026-12-12": 6,
+    "2026-12-13": 5,
+    "2026-12-14": 4
   },
   "languages": {
     "scope": "all",
     "private_repos": 7,
     "weighting": "commits",
-    "since": "2025-12-07",
+    "since": "2025-12-14",
     "repos": 12,
-    "commits": 766,
+    "commits": 769,
     "shares": [
       [
         "TypeScript",

@@ -1,19 +1,19 @@
 {
-  "as_of": "2026-12-19",
-  "period_start": "2025-12-14",
-  "period_end": "2026-12-19",
-  "calendar_days": 371,
-  "total_contributions": 1975,
+  "as_of": "2026-12-21",
+  "period_start": "2025-12-21",
+  "period_end": "2026-12-21",
+  "calendar_days": 366,
+  "total_contributions": 1952,
   "contributed_today": true,
-  "active_days": 262,
-  "active_day_percent": 70.6,
+  "active_days": 258,
+  "active_day_percent": 70.5,
   "best_day_count": 62,
   "best_day_dates": [
     "2026-10-30"
   ],
-  "avg_per_active_day": 7.5,
-  "current_streak": 16,
-  "current_streak_end": "2026-12-19",
+  "avg_per_active_day": 7.6,
+  "current_streak": 18,
+  "current_streak_end": "2026-12-21",
   "current_streak_start": "2026-12-04",
   "longest_streak": 24,
   "longest_streak_start": "2026-03-27",
@@ -21,7 +21,7 @@
   "streak_rule": "Current streak ends today when today has contributions, otherwise yesterday (today may be incomplete). Both streaks are clipped to the displayed calendar window.",
   "window_rule": "Same window as GitHub's profile calendar: the Sunday before one year ago through today (UTC).",
   "monthly_contributions": {
-    "2025-12": 45,
+    "2025-12": 18,
     "2026-01": 145,
     "2026-02": 99,
     "2026-03": 113,
@@ -33,16 +33,9 @@
     "2026-09": 212,
     "2026-10": 282,
     "2026-11": 390,
-    "2026-12": 195
+    "2026-12": 199
   },
   "daily_contributions": {
-    "2025-12-14": 5,
-    "2025-12-15": 2,
-    "2025-12-16": 1,
-    "2025-12-17": 7,
-    "2025-12-18": 8,
-    "2025-12-19": 0,
-    "2025-12-20": 4,
     "2025-12-21": 4,
     "2025-12-22": 0,
     "2025-12-23": 1,
@@ -406,13 +399,15 @@
     "2026-12-16": 28,
     "2026-12-17": 3,
     "2026-12-18": 3,
-    "2026-12-19": 3
+    "2026-12-19": 3,
+    "2026-12-20": 3,
+    "2026-12-21": 1
   },
   "languages": {
     "scope": "all",
     "private_repos": 7,
     "weighting": "commits",
-    "since": "2025-12-14",
+    "since": "2025-12-21",
     "repos": 12,
     "commits": 769,
     "shares": [

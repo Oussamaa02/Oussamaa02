@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "period_start": "2025-12-21",
-  "period_end": "2026-12-21",
-  "calendar_days": 366,
+  "period_end": "2026-12-22",
+  "calendar_days": 367,
   "total_contributions": 1952,
-  "contributed_today": true,
+  "contributed_today": false,
   "active_days": 258,
-  "active_day_percent": 70.5,
+  "active_day_percent": 70.3,
   "best_day_count": 62,
   "best_day_dates": [
     "2026-10-30"
@@ -401,7 +401,8 @@
     "2026-12-18": 3,
     "2026-12-19": 3,
     "2026-12-20": 3,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2026-12-22": 0
   },
   "languages": {
     "scope": "all",
